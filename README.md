@@ -1,2 +1,2 @@
-# MY_HTML_PROJECTS
-My HTML and CSS practice projects
+# MY_PROJECTS
+My HTML,CSS and JS practice projects
