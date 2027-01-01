@@ -1,0 +1,274 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9f5;
+    color: #20352f;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #20352f;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e27c50;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #45564f;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e27c50;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #e27c50;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #bd6039;
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #e27c50;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: #e27c50;
+}
+
+.description {
+    color: #718078;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.hero-image {
+    height: 400px;
+    border-radius: 150px 150px 12px 12px;
+    background-image: url(
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1000"
+    );
+    background-size: cover;
+    background-position: center;
+}
+
+/* Destinations */
+.destinations {
+    padding: 70px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading p {
+    color: #e27c50;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    height: 330px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: end;
+    padding: 25px;
+    color: white;
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+.bali {
+    background-image:
+        linear-gradient(transparent, #000a),
+        url("https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800");
+}
+
+.swiss {
+    background-image:
+        linear-gradient(transparent, #000a),
+        url("https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800");
+}
+
+.japan {
+    background-image:
+        linear-gradient(transparent, #000a),
+        url("https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800");
+}
+
+.card-content p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-content h3 {
+    font-size: 28px;
+}
+
+.card-content span {
+    font-size: 13px;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 65px 10%;
+    background: #eaf0e9;
+}
+
+.about h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    max-width: 550px;
+    margin: 0 auto 25px;
+    color: #65736b;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 35px 8%;
+    background: #20352f;
+    color: white;
+}
+
+footer h2 {
+    color: #e27c50;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #bdc9c2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .destinations {
+        padding: 45px 6%;
+    }
+
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        height: 280px;
+    }
+
+    .about {
+        padding: 45px 6%;
+    }
+}
