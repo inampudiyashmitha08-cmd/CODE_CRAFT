@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff;
+    color: #292929;
+}
+
+header {
+    background: #211d1e;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #e8b7a5;
+    letter-spacing: 3px;
+    font-size: 23px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #e8b7a5;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.65), rgba(0,0,0,.1)),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400")
+        center/cover;
+    color: white;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.tag {
+    color: #b46e5d;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero .tag {
+    color: #f4c8b5;
+}
+
+.hero h2 {
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b46e5d;
+    color: white;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #874c40;
+}
+
+.collection {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.collection h2,
+.about h2,
+.contact h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.product {
+    width: 280px;
+    background: #faf7f5;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform .3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 18px 10px 10px;
+}
+
+.product p {
+    color: #777;
+    padding: 0 12px;
+    line-height: 1.5;
+}
+
+.product h4 {
+    color: #a45e4f;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.offer {
+    background: #eee0d9;
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.offer h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.offer p {
+    margin-bottom: 22px;
+}
+
+.about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+.contact {
+    background: #faf7f5;
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+.contact a {
+    color: #a45e4f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #211d1e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .product {
+        width: 100%;
+    }
+}
