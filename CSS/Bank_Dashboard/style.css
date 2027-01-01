@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6fa;
+    color: #202b40;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #8ed4c4;
+}
+
+nav {
+    display: flex;
+    gap: 23px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8ed4c4;
+}
+
+.welcome {
+    margin: 35px 7%;
+    padding: 40px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #172b4d, #376c8a);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome-label {
+    color: #8ed4c4;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.welcome h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    line-height: 1.6;
+}
+
+.welcome-icon {
+    font-size: 60px;
+}
+
+.accounts,
+.transactions {
+    padding: 30px 7%;
+}
+
+.accounts h2,
+.transactions h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.account-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.account-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.05);
+    transition: transform .3s;
+}
+
+.account-card:hover {
+    transform: translateY(-5px);
+}
+
+.account-card span {
+    font-size: 30px;
+}
+
+.account-card p {
+    color: #777;
+    margin: 15px 0 10px;
+}
+
+.account-card h3 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.account-card small {
+    color: #888;
+}
+
+.balance h3 {
+    color: #286b91;
+}
+
+.income h3,
+.positive {
+    color: #15966b;
+}
+
+.expense h3,
+.negative {
+    color: #d65b5b;
+}
+
+.transaction-list {
+    background: white;
+    border-radius: 12px;
+    padding: 10px 25px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.05);
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #edf0f4;
+    gap: 12px;
+}
+
+.transaction:last-child {
+    border-bottom: none;
+}
+
+.transaction-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.transaction-info span {
+    font-size: 25px;
+}
+
+.transaction-info p {
+    color: #888;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.security {
+    margin: 35px 7%;
+    background: #e1f3ed;
+    padding: 35px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.security span {
+    font-size: 35px;
+}
+
+.security h2 {
+    margin: 12px 0;
+}
+
+.security p {
+    color: #526a61;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.contact h2 {
+    margin-bottom: 12px;
+}
+
+.contact p {
+    margin-bottom: 12px;
+}
+
+.contact a {
+    color: #286b91;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+
+    .account-container {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction {
+        align-items: flex-start;
+    }
+
+    .transaction strong {
+        font-size: 13px;
+    }
+}
