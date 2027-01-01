@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6fb;
+    color: #252b3b;
+}
+
+header {
+    background: #252d50;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #aebcff;
+}
+
+.welcome {
+    margin: 35px 7%;
+    padding: 40px;
+    background: linear-gradient(120deg, #4657a5, #7888d8);
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.small-title {
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.welcome h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    line-height: 1.6;
+}
+
+.welcome-icon {
+    font-size: 65px;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin: 30px 7%;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 180px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,.05);
+}
+
+.stat-card span {
+    font-size: 30px;
+}
+
+.stat-card h3 {
+    color: #4657a5;
+    font-size: 28px;
+    margin: 12px 0 6px;
+}
+
+.stat-card p {
+    color: #777;
+}
+
+.courses {
+    padding: 40px 7%;
+}
+
+.courses h2,
+.progress-section h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.course-container {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    background: white;
+    flex: 1;
+    min-width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.05);
+    transition: transform .3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+}
+
+.course-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    color: #777;
+    line-height: 1.5;
+}
+
+.progress-bar {
+    background: #e5e8f1;
+    height: 9px;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 10px;
+    background: #596dcc;
+}
+
+.one {
+    width: 75%;
+}
+
+.two {
+    width: 60%;
+}
+
+.three {
+    width: 45%;
+}
+
+.course-card .percentage {
+    color: #4657a5;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.progress-section {
+    margin: 30px 7%;
+    padding: 35px;
+    background: #e7ebff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.progress-section > p {
+    color: #666;
+    margin-top: 12px;
+}
+
+.journey {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.journey div {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.contact {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+.contact a {
+    color: #4657a5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #252d50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+
+    .welcome-icon {
+        font-size: 40px;
+    }
+
+    .course-card {
+        min-width: 100%;
+    }
+}
