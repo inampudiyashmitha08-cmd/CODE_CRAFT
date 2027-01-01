@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f0f6ff;
+    color: #20304b;
+}
+
+header {
+    background: #153b68;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #9bd9ff;
+}
+
+.hero {
+    margin: 35px 7%;
+    min-height: 340px;
+    padding: 45px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #3186c9, #75c9ed);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.weather-main {
+    width: 100%;
+}
+
+.location {
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.weather-main h2 {
+    font-size: 35px;
+    margin: 15px 0 8px;
+}
+
+.date {
+    opacity: .9;
+}
+
+.temperature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.temperature span {
+    font-size: 65px;
+}
+
+.temperature h3 {
+    font-size: 65px;
+}
+
+.condition {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.description {
+    margin-top: 10px;
+}
+
+.details,
+.forecast {
+    padding: 35px 7%;
+}
+
+.details h2,
+.forecast h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.detail-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.detail-card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.06);
+}
+
+.detail-card span {
+    font-size: 30px;
+}
+
+.detail-card h3 {
+    margin: 12px 0 8px;
+    color: #2476b9;
+}
+
+.detail-card p {
+    color: #777;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.day-card {
+    background: white;
+    text-align: center;
+    padding: 22px 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    transition: transform .3s;
+}
+
+.day-card:hover {
+    transform: translateY(-6px);
+}
+
+.day-card span {
+    display: block;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.day-card p {
+    font-size: 21px;
+    font-weight: bold;
+    color: #2476b9;
+}
+
+.day-card small {
+    display: block;
+    margin-top: 8px;
+    color: #777;
+}
+
+.contact {
+    background: #dceeff;
+    text-align: center;
+    padding: 45px 15px;
+    margin-top: 30px;
+}
+
+.contact h2 {
+    margin-bottom: 12px;
+}
+
+.contact p {
+    margin-bottom: 18px;
+}
+
+.contact a {
+    color: #155b9a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #153b68;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 30px 22px;
+    }
+
+    .temperature h3,
+    .temperature span {
+        font-size: 48px;
+    }
+
+    .detail-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .forecast-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
